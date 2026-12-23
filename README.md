@@ -82,9 +82,8 @@ Blinkit-Sales-Analysis/
 
 ## 🖼️ Dashboard Preview
 
-Add your dashboard screenshot here:
+<img width="1222" height="698" alt="Report_image" src="https://github.com/user-attachments/assets/f44a81ac-6a5d-4938-ae77-7c3461704dc0" />
 
-![Blinkit Power BI Dashboard](Report_png/your-dashboard-image.png)
 
 ## 🚀 How to Explore This Project
 
